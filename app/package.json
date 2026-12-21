@@ -12,7 +12,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "test": "pnpm run lint && node handoff.test.js && pnpm run test:food && pnpm run test:combos && pnpm run test:restaurants && pnpm run test:label && pnpm run test:ask && pnpm run test:mcp && pnpm run test:macros && pnpm run test:whoop && pnpm run test:balance && pnpm run test:nutrition && pnpm run test:digest && pnpm run test:auth && node signout.test.js",
+    "test": "node ../scripts/test-app.mjs",
     "test:food": "node food.test.js",
     "test:nutrition": "node ../server/nutrition.test.js",
     "test:digest": "node ../server/digest.test.js",
